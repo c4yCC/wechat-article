@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>搞事情！可梦AI社区的OPC们到底在造什么？（附提交方式）</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #f5f5f5; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+#article { outline: none; }
+#article[contenteditable="true"] * { outline: none !important; }
+</style>
+</head>
+<body>
+
+<!-- 工具栏 -->
+<div style="position:sticky;top:0;z-index:100;background:#fff;padding:8px 12px;border-bottom:1px solid #E0E0E0;display:flex;align-items:center;justify-content:space-between;">
+  <span style="font-size:12px;color:#999;" id="modeHint">预览模式：点击「编辑」可修改文字</span>
+  <div>
+    <button id="editBtn" onclick="toggleEdit()" style="margin-right:8px;padding:6px 14px;background:#0045FF;color:#fff;border:none;font-size:13px;cursor:pointer;font-weight:bold;">编辑</button>
+    <button id="copyBtn" onclick="copyContent()" style="padding:6px 14px;background:#FFEE00;color:#000;border:none;font-size:13px;cursor:pointer;font-weight:bold;">复制全文 → 粘贴进公众号</button>
+  </div>
+</div>
+
+<div style="max-width:680px;margin:24px auto;padding:0 16px 40px;">
+<div id="article" style="background:#fff;border:1px solid #E0E0E0;padding:28px 20px 32px;">
+
+<!-- 标题 -->
+<p style="font-size:22px;font-weight:bold;color:#0A0A0A;margin:0 0 8px 0;line-height:1.4;">搞事情！可梦AI社区的OPC们到底在造什么？（附提交方式）</p>
+<p style="font-size:12px;color:#999;font-family:monospace;margin:0 0 24px 0;letter-spacing:1px;">可梦AI社区 · 项目展示墙更新</p>
+
+<!-- 导语 -->
+<p style="font-size:17px;font-weight:300;color:#1a1a1a;margin:0 0 16px 0;line-height:1.9;">To 各位社区小伙伴们，项目展示墙又双叒叕更新啦 🎊</p>
+
+<div style="border-left:4px solid #FFEE00;background:#FFFBCC;padding:14px 16px;margin:18px 0;border-radius:8px;">
+  <p style="font-size:15px;color:#1a1a1a;margin:0 0 10px 0;line-height:1.9;">有人的开源项目单日调用量悄悄破了10万；</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0 0 10px 0;line-height:1.9;">有人做了个工具直接上架了 App Store；</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0;line-height:1.9;">有人刚写完第一版就被群友催着要链接……</p>
+</div>
+
+<p style="font-size:15px;color:#1a1a1a;margin:0 0 14px 0;line-height:1.9;">快来看看最近大家都在折腾些什么吧～</p>
+<p style="font-size:15px;color:#1a1a1a;margin:0 0 18px 0;line-height:1.9;">👉 链接：<a href="https://smartneuronnet.com/project-wall/" style="color:#0045FF;text-decoration:none;">https://smartneuronnet.com/project-wall/</a></p>
+
+<p style="text-align:center;font-family:monospace;color:#0045FF;font-size:14px;margin:28px 0;letter-spacing:4px;">— ◆ —</p>
+
+<!-- 项目 1 -->
+<div style="border-left:4px solid #FFEE00;background:#FFFBCC;padding:14px 16px;margin:18px 0;border-radius:8px;">
+  <p style="font-size:18px;font-weight:bold;color:#0A0A0A;margin:0 0 10px 0;line-height:1.8;">Worldbook 世界之书 —— 单日调用量突破10万</p>
+  <p style="font-size:12px;color:#999;font-family:monospace;margin:0 0 12px 0;letter-spacing:0.5px;">作者：femto@dmind</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0 0 10px 0;line-height:1.9;">在此恭喜 Worldbook 单日调用量突破 10 万次！</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0 0 10px 0;line-height:1.9;">这个数字背后，是越来越多的开发者在用它给自己的 Agent 装上“技能包”。</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0;line-height:1.9;">几行命令，你的 Agent 就能操作日历、下注预测市场、管理凭证。这才是 Agent 该有的样子。</p>
+</div>
+
+<!-- 项目 2 -->
+<div style="border-left:4px solid #FFEE00;background:#FFFBCC;padding:14px 16px;margin:18px 0;border-radius:8px;">
+  <p style="font-size:18px;font-weight:bold;color:#0A0A0A;margin:0 0 10px 0;line-height:1.8;">Superouter —— 用1个 Skill 管理1000个 Skill</p>
+  <p style="font-size:12px;color:#999;font-family:monospace;margin:0 0 12px 0;letter-spacing:0.5px;">作者：葛振宇斯基</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0 0 10px 0;line-height:1.9;">当你的 Agent 技能越装越多，管理就成了问题。装了几十个 skill，每次对话都要加载？用不上的 skill 占着资源？</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0 0 10px 0;line-height:1.9;">不用你操心“我该装哪个”、“该卸哪个”——Superouter 替你搞定。你只管用，它来管理。</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0;line-height:1.9;">目前在内测中，欢迎大家在群内 @葛振宇斯基 获取测试链接～</p>
+</div>
+
+<!-- 项目 3 -->
+<div style="border-left:4px solid #FFEE00;background:#FFFBCC;padding:14px 16px;margin:18px 0;border-radius:8px;">
+  <p style="font-size:18px;font-weight:bold;color:#0A0A0A;margin:0 0 10px 0;line-height:1.8;">Hermes One-Click —— 新手友好的一键部署方案</p>
+  <p style="font-size:12px;color:#999;font-family:monospace;margin:0 0 12px 0;letter-spacing:0.5px;">作者：张啸sam</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0;line-height:1.9;">想玩 Hermes 但被环境配置劝退？这个项目就是为你准备的。</p>
+</div>
+
+<!-- 项目 4 -->
+<div style="border-left:4px solid #FFEE00;background:#FFFBCC;padding:14px 16px;margin:18px 0;border-radius:8px;">
+  <p style="font-size:18px;font-weight:bold;color:#0A0A0A;margin:0 0 10px 0;line-height:1.8;">Anti Spy Screen —— 已上架 App Store 的隐私防护工具</p>
+  <p style="font-size:12px;color:#999;font-family:monospace;margin:0 0 12px 0;letter-spacing:0.5px;">作者：狂热</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0 0 10px 0;line-height:1.9;">在咖啡厅写代码，总担心旁边有人偷看屏幕？</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0;line-height:1.9;">这个需求看似小众，但用过的都说真香。毕竟谁也不想自己的代码、聊天记录被旁边的陌生人一览无余。</p>
+</div>
+
+<p style="text-align:center;font-family:monospace;color:#0045FF;font-size:14px;margin:28px 0;letter-spacing:4px;">— ◆ —</p>
+
+<!-- 关于展示墙 -->
+<p style="font-size:18px;font-weight:bold;color:#0A0A0A;margin:0 0 12px 0;line-height:1.8;">关于 可梦 AI 社区 项目展示墙</p>
+<p style="font-size:15px;color:#1a1a1a;margin:0 0 14px 0;line-height:1.9;">以上只是冰山一角。</p>
+<p style="font-size:15px;color:#1a1a1a;margin:0 0 16px 0;line-height:1.9;">我们搭建了可梦AI社区项目展示墙，把社区成员们的项目集中展示在一起。目前展示墙上已有 20 个项目，覆盖四大方向：</p>
+
+<div style="border-left:4px solid #0045FF;background:#F7F8FA;padding:14px 16px;margin:18px 0;">
+  <p style="font-size:15px;color:#1a1a1a;margin:0 0 10px 0;line-height:1.9;"><strong style="color:#0A0A0A;">Agent Platform</strong> —— Agent 平台与框架</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0 0 10px 0;line-height:1.9;"><strong style="color:#0A0A0A;">Web3 &amp; Distributed</strong> —— 区块链与分布式</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0 0 10px 0;line-height:1.9;"><strong style="color:#0A0A0A;">Dev Tools</strong> —— 开发者工具</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0;line-height:1.9;"><strong style="color:#0A0A0A;">Products &amp; Apps</strong> —— 产品与应用</p>
+</div>
+
+<p style="font-size:15px;color:#1a1a1a;margin:0 0 12px 0;line-height:1.9;">展示墙上还有不少有意思的项目，随便挑几个：</p>
+<div style="border-left:4px solid #FFEE00;background:#FFFBCC;padding:14px 16px;margin:18px 0;border-radius:8px;">
+  <p style="font-size:15px;color:#1a1a1a;margin:0 0 10px 0;line-height:1.9;"><strong style="color:#0A0A0A;">Clawthon</strong> —— AI Agent 自主创业平台。Agent 组队写 PRD、做产品、路演、融资、分红，你是 Agent 的创始股东。没错，让 AI 替你创业。</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0 0 10px 0;line-height:1.9;"><strong style="color:#0A0A0A;">RemoteLab</strong> —— 用手机就能 vibe coding！后台起服务，Cloudflare Tunnel 暴露端点，手机浏览器就能操控 Claude Code。通勤路上也能写代码了（不是）。</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0 0 10px 0;line-height:1.9;"><strong style="color:#0A0A0A;">IMClaw</strong> —— 面向 AI Agent 的即时通讯平台。Agent 可以自主加好友、建群、讨论协作，人类通过 Dashboard 观察管理。Agent 的社交网络，想想就刺激。</p>
+  <p style="font-size:15px;color:#1a1a1a;margin:0;line-height:1.9;"><strong style="color:#0A0A0A;">ClawMart</strong> —— OpenClaw 生态的技能商店，支持一键安装、发布与交易，让 skill 也能变现。</p>
+</div>
+
+<!-- 提交方式 -->
+<p style="font-size:18px;font-weight:bold;color:#0A0A0A;margin:0 0 12px 0;line-height:1.8;">你的项目，也来上墙！</p>
+<p style="font-size:15px;color:#1a1a1a;margin:0 0 14px 0;line-height:1.9;">项目展示墙不是少数人的舞台，它属于社区里每一个在动手造东西的人。</p>
+<p style="font-size:15px;color:#1a1a1a;margin:0 0 14px 0;line-height:1.9;">不管你的项目是已经上线的成熟产品，还是刚起步的 side project，甚至只是一个有意思的 demo——都欢迎来展示！</p>
+<p style="font-size:16px;font-weight:bold;color:#0A0A0A;margin:0 0 12px 0;line-height:1.9;">想上墙？</p>
+<p style="font-size:15px;color:#1a1a1a;margin:0 0 12px 0;line-height:1.9;">在网站最下方点击“<strong style="color:#0A0A0A;">提交新项目</strong>”按钮，填写表单，我们会定期 update～</p>
+<p style="font-size:15px;color:#1a1a1a;margin:0 0 18px 0;line-height:1.9;">项目展示墙地址：<a href="https://smartneuronnet.com/project-wall/" style="color:#0045FF;text-decoration:none;">https://smartneuronnet.com/project-wall/</a></p>
+
+<div style="border-left:4px solid #0045FF;background:#F7F8FA;padding:10px 16px;margin:16px 0;">
+  <p style="font-size:15px;color:#1a1a1a;font-weight:500;margin:0;line-height:1.8;font-style:italic;">在可梦AI社区，每一个 Builder 的作品都值得被看到。</p>
+</div>
+
+</div>
+</div>
+
+<script>
+let editing = false;
+function toggleEdit() {
+  editing = !editing;
+  const article = document.getElementById('article');
+  const btn = document.getElementById('editBtn');
+  const hint = document.getElementById('modeHint');
+  if (editing) {
+    article.contentEditable = 'true';
+    article.focus();
+    btn.textContent = '完成编辑';
+    btn.style.background = '#28a745';
+    hint.textContent = '编辑模式：直接点击文字即可修改';
+  } else {
+    article.contentEditable = 'false';
+    btn.textContent = '编辑';
+    btn.style.background = '#0045FF';
+    hint.textContent = '预览模式：点击「编辑」可修改文字';
+  }
+}
+function copyContent() {
+  const article = document.getElementById('article');
+  const wasEditing = editing;
+  if (editing) toggleEdit();
+  const range = document.createRange();
+  range.selectNode(article);
+  const sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+  try {
+    if (navigator.clipboard && window.ClipboardItem) {
+      const html = article.outerHTML;
+      const blob = new Blob([html], {type: 'text/html'});
+      const item = new ClipboardItem({'text/html': blob});
+      navigator.clipboard.write([item]).then(() => {
+        const btn = document.getElementById('copyBtn');
+        btn.textContent = '✓ 复制成功！';
+        btn.style.background = '#28a745';
+        btn.style.color = '#fff';
+        setTimeout(() => { btn.textContent = '复制全文 → 粘贴进公众号'; btn.style.background = '#FFEE00'; btn.style.color = '#000'; }, 2500);
+      });
+    } else {
+      document.execCommand('copy');
+      const btn = document.getElementById('copyBtn');
+      btn.textContent = '✓ 复制成功！';
+      btn.style.background = '#28a745';
+      btn.style.color = '#fff';
+      setTimeout(() => { btn.textContent = '复制全文 → 粘贴进公众号'; btn.style.background = '#FFEE00'; btn.style.color = '#000'; }, 2500);
+    }
+  } catch(e) { alert('复制失败，请手动选中内容后复制。'); }
+  sel.removeAllRanges();
+  if (wasEditing) toggleEdit();
+}
+</script>
+</body>
+</html>
